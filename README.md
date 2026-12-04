@@ -136,6 +136,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 | App | Server | Notes |
 |---|---|---|
 | MinerU 文档解析 | 🏢 [`opendatalab/MinerU-Ecosystem/mcp`](https://github.com/opendatalab/MinerU-Ecosystem/tree/main/mcp) | PDF, Office and image parsing to Markdown; stdio / Streamable HTTP; documents go to MinerU cloud, with anonymous Flash mode or own API token<br><sub>🆓&nbsp;无需 · 🔑&nbsp;API&nbsp;Key</sub> |
+| JustMarkdown 文档转 Markdown | 🏢 🌐 [JustMarkdown MCP](https://justmarkdown.com/mcp) · endpoint `https://justmarkdown.com/api/mcp` | PDF/Word/PPT/Excel/EPUB/HTML/URL → Markdown；文字层 PDF 免费，结构化 OCR 按页计费、失败不计费<br><sub>🆓&nbsp;无需 · 🔑&nbsp;API Key&nbsp;可选</sub> |
 | 滴答清单 Dida | 🏢 [official MCP guide](https://help.dida365.com/articles/7438132116019216384) — `https://mcp.dida365.com` | Tasks, lists, habits and focus records; Streamable HTTP, OAuth or API token; includes write operations<br><sub>🔐&nbsp;OAuth · 🔑&nbsp;Token</sub> |
 | 飞书项目 Feishu Project | 🏢 [official MCP connection guide](https://project.feishu.cn/b/helpcenter/1ykiuvvj/wzb3ycsc) | Project/work-item queries and updates; enable MCP access in the product; HTTP OAuth, `X-Mcp-Token` or stdio setup; capabilities depend on edition and permissions<br><sub>🔐&nbsp;OAuth · 🔑&nbsp;Token</sub> |
 | Doc2X 文档解析 | 🏢 [`NoEdgeAI/doc2x-mcp`](https://github.com/NoEdgeAI/doc2x-mcp) | PDF/image parsing, formula/table extraction, document export & layout JSON; MIT stdio server, own API key required, cloud API usage billed<br><sub>🔑&nbsp;API&nbsp;Key</sub> |
