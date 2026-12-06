@@ -211,6 +211,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 | 智慧芽 PatSnap | 🏢 official remote MCP (beta) — `https://connect.zhihuiya.com/2b0355/logic-mcp` ([API keys](https://open.zhihuiya.com/dashboard/api-keys)) | patent + paper search and detail fetch; Bearer API key, billed against your account quota<br><sub>🔑&nbsp;API&nbsp;Key</sub> |
 | 知网 CNKI | 👥 [`xxxxchaos/cnki-mcp-server`](https://github.com/xxxxchaos/cnki-mcp-server) | Chinese academic search<br><sub>🆓&nbsp;无需</sub> |
 | AMiner | 👥 [`huanghuoguoguo/aminer-mcp`](https://github.com/huanghuoguoguo/aminer-mcp) | scholars, papers, patents (free tier)<br><sub>🔑&nbsp;Token</sub> |
+| [SpecStream](https://specstream.ai/docs/mcp) | Live web search ($1/1,000 fast), page extraction ($0.80/1,000), and structured web data MCP server (hosted OAuth or npx @specstream/mcp). | REST / MCP |
 
 ## 🌦️ 天气 · Weather
 
