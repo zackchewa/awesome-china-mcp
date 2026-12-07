@@ -90,6 +90,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 | 携程 Ctrip | 👥 [`bianwuqiong/ctrip-hotel-skill`](https://github.com/bianwuqiong/ctrip-hotel-skill) | hotel price — Agent Skill via Playwright (not a native MCP server)<br><sub>📱&nbsp;扫码登录</sub> |
 | 途牛旅游 Tuniu | 🏢 official remote MCP — `https://openapi.tuniu.cn/mcp/hotel` · `…/mcp/flight` ([开放平台](https://open.tuniu.com/mcp/login)) · 🏢 [`tuniucorp/tuniu-cli`](https://github.com/tuniucorp/tuniu-cli) ⭐9 | hotels, domestic flights, tickets, trains, cruises; auth is an `apiKey` request header, not `Authorization: Bearer`<br><sub>🔑&nbsp;API&nbsp;Key</sub> |
 | 美团 Meituan | 👥 [`LewisChen1219/Meituan-Mcp-Server-WIP`](https://github.com/LewisChen1219/Meituan-Mcp-Server-WIP) | food ordering (WIP)<br><sub>📱&nbsp;登录态&nbsp;session</sub> |
+| 深圳/中国入境旅行指南 Shenzhen Decoded | 🏢 official remote MCP — `https://www.shenzhendecoded.com/mcp/claude` ([docs](https://www.shenzhendecoded.com/en/tools/china-travel-guide)) | passport visa-free entry check, live Hong Kong–Shenzhen border queues (HK ImmD open data), dated Alipay/WeChat Pay/eSIM guides<br><sub>🆓&nbsp;无需</sub> |
 
 ## 💳 支付 · Payments
 
