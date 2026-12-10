@@ -331,6 +331,7 @@ These complement the MCP catalog. The linked integrations below are Skills, CLIs
 | 阿里云短信 Alibaba Cloud SMS | 🏢 [official API docs](https://help.aliyun.com/zh/sms/developer-reference/api-dysmsapi-2017-05-25-overview) | Query approved signatures/templates, send domestic SMS by template, check delivery status; billed per message; reachable via the generic Alibaba Cloud OpenAPI MCP (product code Dysmsapi)<br><sub>☁️&nbsp;AccessKey</sub> |
 | 腾讯云短信 Tencent Cloud SMS | 🏢 [official API docs](https://cloud.tencent.com/document/product/382/13444) | Query approved signatures/templates and send domestic SMS by template; SecretId/SecretKey plus SmsSdkAppId and region; billed per message<br><sub>☁️&nbsp;SecretId&nbsp;/&nbsp;Key</sub> |
 | 赛邮 SUBMAIL | 🏢 [official API docs](https://www.mysubmail.com/documents) | Read SMS delivery logs and remaining SMS quota for your own app; read-only; SMS AppID + AppKey<br><sub>🪪&nbsp;AppID&nbsp;/&nbsp;Secret</sub> |
+| [OLEG x402 Tools](https://x402.fored.id/) | `https://x402.fored.id/mcp` | 90+ pay-per-call DevSecOps, DNS/TLS, webhook, GitHub supply-chain & SEO audit endpoints over Streamable HTTP MCP and Base USDC HTTP 402 |
 
 ---
 
