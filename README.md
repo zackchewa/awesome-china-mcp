@@ -207,6 +207,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 | 中国法律法规 | 👥 [`Yuhamixli/Law-Crawler-RPA-RAG-MCP`](https://github.com/Yuhamixli/Law-Crawler-RPA-RAG-MCP) ⭐32 | crawl 中国法律法规 + RAG Q&A<br><sub>🆓&nbsp;无需</sub> |
 | 华宇元典 Yuandian | 🏢 official remote MCP ×5 — `https://open.chineselaw.com/mcp/{law,case,company,securities,hallucination}/stream` ([config](https://open.chineselaw.com/mcp-config)) | statutes, cases, company and securities law, plus a legal hallucination check; OAuth<br><sub>🔐&nbsp;OAuth</sub> |
 | 法规检索 / 案例 | 👥 [`moyupeng0422/legal-tools`](https://github.com/moyupeng0422/legal-tools) ⭐32 | Chinese-law MCP + Skills: statutes, cases<br><sub>🆓&nbsp;无需&nbsp;/&nbsp;🔑&nbsp;Token</sub> |
+| 文书查 Wenshucha | 🏢 🌐 [Official MCP docs](https://www.wenshucha.com/mcp/quickstart/?utm_source=awesome_china_mcp&utm_medium=mcp) | Search Chinese court judgments, read available text and check case numbers and quotes against indexed records. Limited trial, then paid.<br><sub>🔑&nbsp;API Key</sub> |
 
 ## 📚 学术 · Academic & Research
 
