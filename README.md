@@ -103,6 +103,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 
 | App | Server | Notes |
 |---|---|---|
+| OneFeedAPI 社媒检索 | 👥 [OneFeedAPI MCP](https://github.com/onefeedapi/onefeedapi-mcp) · [接入文档](https://onefeedapi.com/zh/mcp/) | 查询小红书笔记、抖音视频及公众号文章，支持单次限价<br><sub>🆓 查目录 · 🔑 API Key 按次计费</sub> |
 | 小红书 Xiaohongshu | 👥 [`xpzouying/xiaohongshu-mcp`](https://github.com/xpzouying/xiaohongshu-mcp) ⭐16.2k · [`iFurySt/RedNote-MCP`](https://github.com/iFurySt/RedNote-MCP) ⭐1.1k · [`aki66938/xhs-toolkit`](https://github.com/aki66938/xhs-toolkit) ⭐1.4k | read / search / publish<br><sub>📱&nbsp;扫码登录</sub> |
 | 微信公众号 (发布) | 👥 [`caol64/wenyan-mcp`](https://github.com/caol64/wenyan-mcp) ⭐1.3k | auto-format & publish Markdown<br><sub>🪪&nbsp;AppID&nbsp;/&nbsp;Secret</sub> |
 | 微信公众号 (下载) | 👥 [`qiye45/wechatDownload`](https://github.com/qiye45/wechatDownload) ⭐9.7k | batch article download — tool with MCP/Skill support<br><sub>📱&nbsp;微信登录态</sub> |
