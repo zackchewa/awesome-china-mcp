@@ -564,6 +564,7 @@ Directories to *find* servers (not app connectors themselves):
 | [AIbase MCP 资源站](https://www.aibase.com/zh/repos/topic/mcp) | 400+ production servers, Chinese tutorials, beginner-friendly |
 | [Glama — Awesome MCP Servers (中文)](https://glama.ai/mcp/servers) | curated 200+ ready-to-use servers, categorized |
 | [`LeslieLeung/awesome-mcp-server-cn`](https://github.com/LeslieLeung/awesome-mcp-server-cn) · [`yzfly/Awesome-MCP-ZH`](https://github.com/yzfly/Awesome-MCP-ZH) | open-source awesome-lists |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 *See also (global hubs, not China-specific):* [PulseMCP](https://www.pulsemcp.com) (servers + clients + trends) · [Smithery](https://smithery.ai) (beginner-friendly, copy-paste install) · [mcpservers.org](https://mcpservers.org) (curated, quality-focused).
 
