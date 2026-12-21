@@ -57,6 +57,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 
 | Service | Server | Notes |
 |---|---|---|
+| DeedArc MCP Server | 🏢 [官方文档](https://deedarc.com/mcp/) | 英国桥接融资假设、费用、贷款价值比和预计净到账金额工具；远程 Streamable HTTP 端点 `https://mcp.deedarc.com/mcp`，无需登录<br><sub>🆓&nbsp;无需</sub> |
 | 阿里云 CloudOps | 🏢 [`aliyun/alibaba-cloud-ops-mcp-server`](https://github.com/aliyun/alibaba-cloud-ops-mcp-server) ⭐131 | ECS / 运维 operations<br><sub>☁️&nbsp;AccessKey</sub> |
 | 阿里云 Tablestore | 🏢 [`aliyun/alibabacloud-tablestore-mcp-server`](https://github.com/aliyun/alibabacloud-tablestore-mcp-server) ⭐157 | NoSQL / vector store<br><sub>☁️&nbsp;AccessKey</sub> |
 | 阿里云 可观测 Observability | 🏢 [`aliyun/alibabacloud-observability-mcp-server`](https://github.com/aliyun/alibabacloud-observability-mcp-server) ⭐166 | metrics, traces, logs<br><sub>☁️&nbsp;AccessKey</sub> |
