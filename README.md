@@ -186,6 +186,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 
 | App | Server | Notes |
 |---|---|---|
+| QuantDinger (量化研究) | 🏢 [`OpenByteInc/QuantDinger`](https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server) | 通过 `CNStock` 检索 A 股代码、查询行情和 K 线，需连接 QuantDinger 后端。<br><sub>🔑 Agent Token</sub> |
 | FinanceMCP (综合) | 👥 [`guangxiangdebizi/FinanceMCP`](https://github.com/guangxiangdebizi/FinanceMCP) ⭐858 | Tushare + Binance — A股/macro/crypto, real-time<br><sub>🔑&nbsp;Token · 🔑&nbsp;可选&nbsp;Key</sub> |
 | AKShare | 👥 [`aahl/mcp-aktools`](https://github.com/aahl/mcp-aktools) ⭐390 · [`zwldarren/akshare-one-mcp`](https://github.com/zwldarren/akshare-one-mcp) ⭐233 | stocks, crypto, analysis<br><sub>🆓&nbsp;无需</sub> |
 | Tushare | 👥 [`zlinzzzz/finData-mcp-server`](https://github.com/zlinzzzz/finData-mcp-server) ⭐57 · [`hanxuanliang/tsrs-mcp-server`](https://github.com/hanxuanliang/tsrs-mcp-server) ⭐27 | financial data<br><sub>🔑&nbsp;Token</sub> |
