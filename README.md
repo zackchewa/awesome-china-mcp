@@ -495,7 +495,9 @@ These complement the MCP catalog. The linked integrations below are Skills, CLIs
 | 萤石云 | 🌐 [开发者文档](https://open.ys7.com/) | 查询已绑定智能设备信息与在线状态（官方开放 API） |
 | 中国移动 OneNET | 🌐 [开发者文档](https://iot.10086.cn/doc/v5/develop/detail/278) | 查询物联网设备最新属性（官方物模型 API） |
 
-### 💳 支付 · Payments
+| MartLLM 模型市场 | 👥 [`AL-Global-Org/martllm-claude-plugin`](https://github.com/AL-Global-Org/martllm-claude-plugin) · `https://api.martllm.com/mcp/public` | Qwen / Kimi / GLM / DeepSeek 等 1,462 个模型，调用前 `quote` 报价<br><sub>🔑&nbsp;API&nbsp;Key</sub> |
+
+## 💳 支付 · Payments
 
 | App | 官方 API 文档 · Official docs | 能力 · What an agent can do |
 |---|---|---|
