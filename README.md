@@ -258,6 +258,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 | Vidu 生数科技 | 🏢 [`shengshu-ai/vidu-mcp`](https://github.com/shengshu-ai/vidu-mcp) ⭐5 | Text-to-video, image-to-video, reference-to-video and start-end-frame video; stdio via uvx, Python 3.10+; Vidu platform API credits required<br><sub>🔑&nbsp;API&nbsp;Key</sub> |
 | FastGPT | 🏢 [official MCP server feature](https://doc.fastgpt.cn/docs/introduction/guide/dashboard/mcp_server) — `https://<host>/api/mcp/app/<MCP_KEY>/mcp` | Expose your published FastGPT apps/agents as MCP tools (Streamable HTTP; SSE for self-hosted); MCP_KEY in the URL is the credential; running apps consumes credits<br><sub>🔑&nbsp;API&nbsp;Key</sub> |
 | 讯飞星辰 Agent 工作流 iFlytek Astron | 🏢 [`iflytek/ifly-workflow-mcp-server`](https://github.com/iflytek/ifly-workflow-mcp-server) ⭐28 | Call a published iFlytek Agent workflow as an MCP tool; needs flow_id and API Key:API Secret in config.yaml; simple implementation, activity unclear<br><sub>🔑&nbsp;API&nbsp;Key</sub> |
+| 苏哲 AI 费率与排障 MCP (SuZhe AI Pricing MCP) | 🏢 official remote MCP — `https://suzhe.ai/mcp` ([docs](https://suzhe.ai/en/mcp-config-generator)) · 🏢 [`suzhe-ai/ai-pricing-mcp`](https://github.com/suzhe-ai/ai-pricing-mcp) | 17-model LLM API pricing (>272K context cliffs, prompt-cache breakevens), subscription comparison, 15-min uptime & 28 error code diagnostics; MIT/CC BY 4.0, also on PyPI (`suzhe-ai-pricing`)<br><sub>🆓&nbsp;无需鉴权</sub> |
 
 ## 🧰 实用工具 · Utilities
 
