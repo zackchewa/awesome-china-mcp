@@ -103,6 +103,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 
 | App | Server | Notes |
 |---|---|---|
+| ZXKOL 智选达人 | 🏢 🌐 [官方文档](https://zxkol.com/docs) | hosted MCP 2.0 (`https://zxkol.com/api/mcp`) + REST API v2 (`https://zxkol.com/api/v1/zxkol`) for creator discovery, audience insights, viral content, trends and comment insights across 34 platforms<br><sub>🔑&nbsp;API&nbsp;Key&nbsp;/&nbsp;Token</sub> |
 | 小红书 Xiaohongshu | 👥 [`xpzouying/xiaohongshu-mcp`](https://github.com/xpzouying/xiaohongshu-mcp) ⭐16.2k · [`iFurySt/RedNote-MCP`](https://github.com/iFurySt/RedNote-MCP) ⭐1.1k · [`aki66938/xhs-toolkit`](https://github.com/aki66938/xhs-toolkit) ⭐1.4k | read / search / publish<br><sub>📱&nbsp;扫码登录</sub> |
 | 微信公众号 (发布) | 👥 [`caol64/wenyan-mcp`](https://github.com/caol64/wenyan-mcp) ⭐1.3k | auto-format & publish Markdown<br><sub>🪪&nbsp;AppID&nbsp;/&nbsp;Secret</sub> |
 | 微信公众号 (下载) | 👥 [`qiye45/wechatDownload`](https://github.com/qiye45/wechatDownload) ⭐9.7k | batch article download — tool with MCP/Skill support<br><sub>📱&nbsp;微信登录态</sub> |
