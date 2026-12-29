@@ -125,6 +125,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 | 淘宝 / 闲鱼 | 👥 [`Tsinglung-Tseng/ali-mcp`](https://github.com/Tsinglung-Tseng/ali-mcp) | Taobao + Xianyu automation<br><sub>📱&nbsp;扫码登录</sub> |
 | 京东 JD | 👥 [`mako202605/mcp-jd-super-deals`](https://github.com/mako202605/mcp-jd-super-deals) · [`mako202605/mcp-jd-seckill`](https://github.com/mako202605/mcp-jd-seckill) | deals, seckill<br><sub>🆓&nbsp;无需</sub> |
 | 1688 | 👥 [`QuoVadis86/ai-reverse`](https://github.com/QuoVadis86/ai-reverse) ⭐24 | product / image search<br><sub>📱&nbsp;Cookie</sub> |
+| AI订阅比价 数卡星球 Shuka Planet | 👥 [`xwdeshenghuo/shuka-price`](https://github.com/xwdeshenghuo/shuka-price) · remote MCP `https://shukaplanet.com/mcp` | 查 ChatGPT Plus / Claude Pro / Gemini 中文市场价，样本标注来源与核价日期<br><sub>🆓&nbsp;无需</sub> |
 
 ## 🍜 生活服务 · Local Life
 
