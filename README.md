@@ -125,6 +125,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 | 淘宝 / 闲鱼 | 👥 [`Tsinglung-Tseng/ali-mcp`](https://github.com/Tsinglung-Tseng/ali-mcp) | Taobao + Xianyu automation<br><sub>📱&nbsp;扫码登录</sub> |
 | 京东 JD | 👥 [`mako202605/mcp-jd-super-deals`](https://github.com/mako202605/mcp-jd-super-deals) · [`mako202605/mcp-jd-seckill`](https://github.com/mako202605/mcp-jd-seckill) | deals, seckill<br><sub>🆓&nbsp;无需</sub> |
 | 1688 | 👥 [`QuoVadis86/ai-reverse`](https://github.com/QuoVadis86/ai-reverse) ⭐24 | product / image search<br><sub>📱&nbsp;Cookie</sub> |
+| WareRushAI 跨境电商与批发 | 🏢 [WareRushAI B2B & 电商同步](https://warerushai.com/zh/solutions/b2b-wholesale-marketplace) | 跨境多渠道库存实时同步、B2B 批发目录管理与智能履约自动化<br><sub>🔑&nbsp;API&nbsp;Key</sub> |
 
 ## 🍜 生活服务 · Local Life
 
