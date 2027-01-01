@@ -125,6 +125,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 | 淘宝 / 闲鱼 | 👥 [`Tsinglung-Tseng/ali-mcp`](https://github.com/Tsinglung-Tseng/ali-mcp) | Taobao + Xianyu automation<br><sub>📱&nbsp;扫码登录</sub> |
 | 京东 JD | 👥 [`mako202605/mcp-jd-super-deals`](https://github.com/mako202605/mcp-jd-super-deals) · [`mako202605/mcp-jd-seckill`](https://github.com/mako202605/mcp-jd-seckill) | deals, seckill<br><sub>🆓&nbsp;无需</sub> |
 | 1688 | 👥 [`QuoVadis86/ai-reverse`](https://github.com/QuoVadis86/ai-reverse) ⭐24 | product / image search<br><sub>📱&nbsp;Cookie</sub> |
+| 象派灯饰 Xiangpai Lighting | 🏢 🌐 [官方接入文档](https://github.com/shijie617/xiangpai-lighting-mcp) | Hosted Streamable HTTP at `https://www.xiangpailighting.com/api/mcp` for catalog search, fixture specifications and sizing. The separate `submit_custom_rfq` tool sends an inquiry to the factory.<br><sub>🆓&nbsp;无需</sub> |
 
 ## 🍜 生活服务 · Local Life
 
