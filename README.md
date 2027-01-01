@@ -125,6 +125,7 @@ The deepest official coverage in the whole ecosystem — Alibaba Cloud alone shi
 | 淘宝 / 闲鱼 | 👥 [`Tsinglung-Tseng/ali-mcp`](https://github.com/Tsinglung-Tseng/ali-mcp) | Taobao + Xianyu automation<br><sub>📱&nbsp;扫码登录</sub> |
 | 京东 JD | 👥 [`mako202605/mcp-jd-super-deals`](https://github.com/mako202605/mcp-jd-super-deals) · [`mako202605/mcp-jd-seckill`](https://github.com/mako202605/mcp-jd-seckill) | deals, seckill<br><sub>🆓&nbsp;无需</sub> |
 | 1688 | 👥 [`QuoVadis86/ai-reverse`](https://github.com/QuoVadis86/ai-reverse) ⭐24 | product / image search<br><sub>📱&nbsp;Cookie</sub> |
+| 爱诗恩 iShine（IPL / LED 美容设备 B2B 制造） | 🏢 [`WHONOTDESIGNIT/ishine-b2b-mcp`](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) · 🏢 official remote MCP — `https://mcp.iplmanufacturer.com/mcp` | 家用 IPL 脱毛仪与 LED 光疗面罩 OEM/ODM 厂商目录：产品规格、MOQ 与订单条款、退换货政策、逐型号认证范围<br><sub>🆓&nbsp;无需 · 🔑&nbsp;API&nbsp;Key</sub> |
 
 ## 🍜 生活服务 · Local Life
 
